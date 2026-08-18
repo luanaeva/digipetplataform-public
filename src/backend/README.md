@@ -1,4 +1,5 @@
 # Backend
+This is a server-side function that allows authenticated users to claim a professional account (for veterinarians or pet grooming services).
 
 Server-side code. Nothing here renders UI.
 
